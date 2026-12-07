@@ -1,0 +1,35 @@
+id: enps1hdupsm02617sa3g
+folder_id: b1gjl9v71ktgqqo5kg1f
+created_at: "2026-12-07T08:16:13Z"
+name: hw4-alb-sg
+network_id: enp2lfldeql835hd3eiu
+status: ACTIVE
+rules:
+  - id: enp60esmmbv0hie66mdm
+    direction: EGRESS
+    ports:
+      from_port: "8080"
+      to_port: "8080"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 10.42.0.0/24
+  - id: enp3grf2sk4kolr3rvfd
+    direction: INGRESS
+    ports:
+      from_port: "80"
+      to_port: "80"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 0.0.0.0/0
+  - id: enpgprufbgcsr4nm8jed
+    direction: INGRESS
+    ports:
+      from_port: "30080"
+      to_port: "30080"
+    protocol_name: TCP
+    protocol_number: "6"
+    predefined_target: loadbalancer_healthchecks

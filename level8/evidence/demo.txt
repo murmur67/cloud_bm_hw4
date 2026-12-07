@@ -1,0 +1,119 @@
+2026-12-07 11:25:58 +0300
+
+=== Оба бэкенда готовы ===
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.7",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.13",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  }
+]
+Connection timed out during banner exchange
+Connection to 51.250.12.51 port 22 timed out
+Connection timed out during banner exchange
+Connection to 51.250.12.51 port 22 timed out
+HTTP-запросы к публичному адресу http://89.169.133.210/ с hw4-vm
+   6 Hello from hw4-web-1
+   6 Hello from hw4-web-2
+
+=== Прямая проверка из hw4-vm ===
+hw4-vm
+curl --connect-timeout 4 http://10.42.0.7:8080/
+curl: (28) Connection timed out after 4002 milliseconds
+curl exit code: 28
+curl --connect-timeout 4 http://10.42.0.13:8080/
+curl exit code: 28
+curl: (28) Connection timed out after 4002 milliseconds
+
+=== Остановка сервиса на hw4-web-1 ===
+Warning: Permanently added '10.42.0.7' (ED25519) to the list of known hosts.
+hw4-web-1
+inactive
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "UNHEALTHY",
+          "failed_active_hc": true
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.7",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.13",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  }
+]
+  12 Hello from hw4-web-2
+
+=== Восстановление сервиса ===
+[
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.7",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  },
+  {
+    "status": {
+      "zone_statuses": [
+        {
+          "zone_id": "ru-central1-a",
+          "status": "HEALTHY"
+        }
+      ]
+    },
+    "target": {
+      "ip_address": "10.42.0.13",
+      "subnet_id": "e9bgn22ao87r8n93pf55"
+    }
+  }
+]
+2026-12-07 11:27:14 +0300

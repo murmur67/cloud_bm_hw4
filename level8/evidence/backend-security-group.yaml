@@ -1,0 +1,25 @@
+id: enphror10l3f4trgrglr
+folder_id: b1gjl9v71ktgqqo5kg1f
+created_at: "2026-12-07T08:16:15Z"
+name: hw4-web-sg
+network_id: enp2lfldeql835hd3eiu
+status: ACTIVE
+rules:
+  - id: enpjiaqji05air48440k
+    direction: INGRESS
+    ports:
+      from_port: "22"
+      to_port: "22"
+    protocol_name: TCP
+    protocol_number: "6"
+    cidr_blocks:
+      v4_cidr_blocks:
+        - 10.42.0.17/32
+  - id: enpdvnb97rm8ugjvuk74
+    direction: INGRESS
+    ports:
+      from_port: "8080"
+      to_port: "8080"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enps1hdupsm02617sa3g

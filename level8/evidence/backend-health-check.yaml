@@ -1,0 +1,21 @@
+id: ds77l469htd3pqskmbdq
+name: hw4-web-backends
+folder_id: b1gjl9v71ktgqqo5kg1f
+http:
+  backends:
+    - name: web
+      backend_weight: "1"
+      load_balancing_config: {}
+      port: "8080"
+      target_groups:
+        target_group_ids:
+          - ds76sfsdhkdi1qt3iaeq
+      healthchecks:
+        - timeout: 1s
+          interval: 3s
+          healthy_threshold: "2"
+          unhealthy_threshold: "2"
+          healthcheck_port: "8080"
+          http:
+            path: /health
+created_at: "2026-12-07T08:24:22.623906926Z"

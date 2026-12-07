@@ -24,4 +24,5 @@
 - [Вход в консоль Yandex Cloud](screenshots/console.png)
 - [Активная сеть hw4-net и подсеть hw4-subnet с CIDR 10.42.0.0/24](screenshots/network-overview.png)
 - [ВМ в статусе Running и её публичный IP](screenshots/vm.png)
+- [Привязка ВМ hw4-vm к подсети hw4-subnet и её IP-адреса](screenshots/vm-network.png)
 - [SSH-подключение и вывод команд](screenshots/ssh.png)

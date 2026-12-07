@@ -22,7 +22,6 @@
 ## Подтверждения
 
 - [Вход в консоль Yandex Cloud](screenshots/console.png)
-- [Сеть и подсеть в списке сетевого интерфейса](screenshots/network-subnet.png)
-- [Форма создания подсети](screenshots/subnet-settings.png)
+- [Активная сеть hw4-net и подсеть hw4-subnet с CIDR 10.42.0.0/24](screenshots/network-overview.png)
 - [ВМ в статусе Running и её публичный IP](screenshots/vm.png)
 - [SSH-подключение и вывод команд](screenshots/ssh.png)
